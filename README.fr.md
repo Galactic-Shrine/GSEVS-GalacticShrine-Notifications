@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Notifications`
 
 Modèles et fonctions de notification communs aux applications GSEVS.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

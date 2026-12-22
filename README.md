@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Notifications`
 
 Shared notification models and facilities for GSEVS applications.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
